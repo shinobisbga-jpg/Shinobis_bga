@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shinobis Bga | Tienda Anime</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background: #101018;
+  color: white;
+}
+header {
+  background: #191923;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e63946;
+}
+.logo { font-size: 23px; font-weight: bold; }
+.logo span { color: #ff4055; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 13px;
+}
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg,#27132e,#151525,#3b101d);
+}
+.hero h1 { font-size: 36px; margin-bottom: 15px; }
+.hero h1 span { color: #ff4055; }
+.hero p { color: #ddd; line-height: 1.6; }
+.btn {
+  display: inline-block;
+  background: #e63946;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 25px;
+  font-weight: bold;
+}
+section { padding: 40px 18px; }
+h2 { text-align: center; margin-bottom: 25px; }
+.productos {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+.producto {
+  background: #20202d;
+  padding: 20px 12px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #383846;
+}
+.producto .icono { font-size: 42px; }
+.producto h3 { margin: 12px 0; }
+.producto p { color: #bbb; font-size: 13px; }
+.producto a {
+  display: inline-block;
+  color: #ff6675;
+  margin-top: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+footer {
+  background: #191923;
+  text-align: center;
+  padding: 30px 15px;
+  color: #bbb;
+  font-size: 13px;
+}
+@media(max-width: 360px) {
+  .hero h1 { font-size: 29px; }
+  nav a { margin-left: 5px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SHINOBIS <span>BGA</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+  </nav>
+</header>
+
+<div class="hero" id="inicio">
+  <h1>¡Bienvenido al universo <span>Anime!</span></h1>
+  <p>Figuras originales y coleccionables<br>
+  para verdaderos fanáticos del anime.</p>
+  <a class="btn" href="#catalogo">EXPLORAR CATÁLOGO</a>
+</div>
+
+<section id="catalogo">
+  <h2>⚔️ Nuestro catálogo ⚔️</h2>
+  <div class="productos">
+
+    <div class="producto">
+      <div class="icono">🍥</div>
+      <h3>Naruto</h3>
+      <p>Figuras y coleccionables</p>
+      <a href="#contacto">Consultar disponibilidad</a>
+    </div>
+
+    <div class="producto">
+      <div class="icono">🏴‍☠️</div>
+      <h3>One Piece</h3>
+      <p>Figuras y coleccionables</p>
+      <a href="#contacto">Consultar disponibilidad</a>
+    </div>
+
+    <div class="producto">
+      <div class="icono">👹</div>
+      <h3>Jujutsu Kaisen</h3>
+      <p>Figuras y coleccionables</p>
+      <a href="#contacto">Consultar disponibilidad</a>
+    </div>
+
+    <div class="producto">
+      <div class="icono">🪚</div>
+      <h3>Chainsaw Man</h3>
+      <p>Figuras y coleccionables</p>
+      <a href="#contacto">Consultar disponibilidad</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contacto" style="text-align:center">
+  <h2>¿Buscas una figura especial?</h2>
+  <p>¡Escríbenos y consulta nuestro catálogo!</p>
+  <a class="btn" href="https://wa.me/57TU_NUMERO">
+    CONSULTAR POR WHATSAPP
+  </a>
+</section>
+
+<footer>
+  <p>SHINOBIS BGA 🇯🇵</p>
+  <p>El universo anime en un solo lugar.</p>
+</footer>
+
+</body>
+</html>
