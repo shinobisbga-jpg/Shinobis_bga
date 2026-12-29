@@ -1,152 +1,270 @@
 
+ 
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shinobis Bga | Tienda Anime</title>
+<meta name="theme-color" content="#101010">
+<title>Shinobis Bga | Figuras Anime</title>
+
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: Arial, sans-serif;
-  background: #101018;
-  color: white;
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#101010;
+ color:#fff;
 }
-header {
-  background: #191923;
-  padding: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 2px solid #e63946;
+
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 6%;
+ background:#080808;
+ border-bottom:2px solid #f5c518;
+ position:sticky;
+ top:0;
+ z-index:10;
 }
-.logo { font-size: 23px; font-weight: bold; }
-.logo span { color: #ff4055; }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 12px;
-  font-size: 13px;
+
+.logo{
+ font-size:21px;
+ font-weight:900;
+ letter-spacing:1px;
 }
-.hero {
-  text-align: center;
-  padding: 75px 20px;
-  background: linear-gradient(135deg,#27132e,#151525,#3b101d);
+
+.logo span{color:#f5c518}
+
+nav a{
+ color:#fff;
+ text-decoration:none;
+ margin-left:15px;
+ font-size:13px;
 }
-.hero h1 { font-size: 36px; margin-bottom: 15px; }
-.hero h1 span { color: #ff4055; }
-.hero p { color: #ddd; line-height: 1.6; }
-.btn {
-  display: inline-block;
-  background: #e63946;
-  color: white;
-  padding: 14px 22px;
-  border-radius: 8px;
-  text-decoration: none;
-  margin-top: 25px;
-  font-weight: bold;
+
+.hero{
+ text-align:center;
+ padding:85px 20px;
+ background:radial-gradient(ellipse at top,#51400d,#211d12 50%,#101010);
 }
-section { padding: 40px 18px; }
-h2 { text-align: center; margin-bottom: 25px; }
-.productos {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 15px;
+
+.tag{
+ color:#f5c518;
+ font-size:12px;
+ letter-spacing:3px;
+ text-transform:uppercase;
+ margin-bottom:18px;
 }
-.producto {
-  background: #20202d;
-  padding: 20px 12px;
-  text-align: center;
-  border-radius: 12px;
-  border: 1px solid #383846;
+
+.hero h1{
+ font-size:clamp(34px,8vw,58px);
+ line-height:1.1;
 }
-.producto .icono { font-size: 42px; }
-.producto h3 { margin: 12px 0; }
-.producto p { color: #bbb; font-size: 13px; }
-.producto a {
-  display: inline-block;
-  color: #ff6675;
-  margin-top: 12px;
-  text-decoration: none;
-  font-weight: bold;
+
+.hero h1 span{color:#f5c518}
+
+.hero p{
+ color:#eee;
+ line-height:1.7;
+ margin-top:20px;
 }
-footer {
-  background: #191923;
-  text-align: center;
-  padding: 30px 15px;
-  color: #bbb;
-  font-size: 13px;
+
+.btn{
+ display:inline-block;
+ background:#f5c518;
+ color:#101010;
+ padding:15px 23px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:25px;
 }
-@media(max-width: 360px) {
-  .hero h1 { font-size: 29px; }
-  nav a { margin-left: 5px; }
+
+.btn:hover{background:#ffdf55}
+
+section{padding:55px 6%}
+
+.section-title{
+ text-align:center;
+ font-size:27px;
+ margin-bottom:12px;
+}
+
+.subtitle{
+ text-align:center;
+ color:#ccc;
+ margin-bottom:30px;
+ font-size:14px;
+}
+
+.categories{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ max-width:850px;
+ margin:auto;
+}
+
+.category{
+ background:linear-gradient(145deg,#252525,#141414);
+ border:1px solid #665416;
+ border-radius:14px;
+ padding:25px 12px;
+ text-align:center;
+}
+
+.category .emoji{font-size:43px}
+
+.category h3{
+ margin:12px 0 7px;
+ color:#f5c518;
+}
+
+.category p{
+ font-size:12px;
+ color:#ccc;
+}
+
+.category a{
+ display:inline-block;
+ color:#f5c518;
+ text-decoration:none;
+ margin-top:15px;
+ font-weight:bold;
+ font-size:13px;
+}
+
+.feature{
+ max-width:850px;
+ margin:auto;
+ text-align:center;
+ background:linear-gradient(120deg,#332b12,#171717);
+ border:1px solid #806b20;
+ border-radius:15px;
+ padding:35px 20px;
+}
+
+.feature h2{color:#f5c518}
+
+.feature p{
+ color:#eee;
+ line-height:1.7;
+ margin-top:12px;
+}
+
+footer{
+ text-align:center;
+ padding:35px 15px;
+ background:#080808;
+ color:#ccc;
+ font-size:13px;
+ border-top:1px solid #f5c518;
+}
+
+footer strong{color:#f5c518}
+
+@media(max-width:480px){
+ header{padding:17px 4%}
+ .logo{font-size:17px}
+ nav a{font-size:12px;margin-left:9px}
+ .categories{gap:10px}
+ .category{padding:20px 8px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">SHINOBIS <span>BGA</span></div>
-  <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#catalogo">Catálogo</a>
-  </nav>
+ <div class="logo">SHINOBIS <span>BGA</span></div>
+ <nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#catalogo">Catálogo</a>
+ </nav>
 </header>
 
-<div class="hero" id="inicio">
-  <h1>¡Bienvenido al universo <span>Anime!</span></h1>
-  <p>Figuras originales y coleccionables<br>
-  para verdaderos fanáticos del anime.</p>
-  <a class="btn" href="#catalogo">EXPLORAR CATÁLOGO</a>
-</div>
+<main>
 
-<section id="catalogo">
-  <h2>⚔️ Nuestro catálogo ⚔️</h2>
-  <div class="productos">
+ <div class="hero" id="inicio">
+  <div class="tag">Bienvenido a Shinobis Bga</div>
 
-    <div class="producto">
-      <div class="icono">🍥</div>
-      <h3>Naruto</h3>
-      <p>Figuras y coleccionables</p>
-      <a href="#contacto">Consultar disponibilidad</a>
-    </div>
+  <h1>Tu universo <span>Anime</span><br>comienza aquí</h1>
 
-    <div class="producto">
-      <div class="icono">🏴‍☠️</div>
-      <h3>One Piece</h3>
-      <p>Figuras y coleccionables</p>
-      <a href="#contacto">Consultar disponibilidad</a>
-    </div>
+  <p>
+   Figuras originales y coleccionables<br>
+   para verdaderos fanáticos del anime.
+  </p>
 
-    <div class="producto">
-      <div class="icono">👹</div>
-      <h3>Jujutsu Kaisen</h3>
-      <p>Figuras y coleccionables</p>
-      <a href="#contacto">Consultar disponibilidad</a>
-    </div>
+  <a class="btn" href="#catalogo">EXPLORAR CATÁLOGO ↓</a>
+ </div>
 
-    <div class="producto">
-      <div class="icono">🪚</div>
-      <h3>Chainsaw Man</h3>
-      <p>Figuras y coleccionables</p>
-      <a href="#contacto">Consultar disponibilidad</a>
-    </div>
+ <section id="catalogo">
+
+  <h2 class="section-title">⚔️ Explora nuestro universo</h2>
+  <p class="subtitle">Encuentra tus personajes favoritos</p>
+
+  <div class="categories">
+
+   <div class="category">
+    <div class="emoji">🍥</div>
+    <h3>Naruto</h3>
+    <p>El camino del ninja</p>
+    <a href="https://wa.me/573208693939?text=Hola%20Shinobis%20Bga%2C%20quiero%20consultar%20figuras%20de%20Naruto.">Consultar figuras ↗</a>
+   </div>
+
+   <div class="category">
+    <div class="emoji">🏴‍☠️</div>
+    <h3>One Piece</h3>
+    <p>La aventura continúa</p>
+    <a href="https://wa.me/573208693939?text=Hola%20Shinobis%20Bga%2C%20quiero%20consultar%20figuras%20de%20One%20Piece.">Consultar figuras ↗</a>
+   </div>
+
+   <div class="category">
+    <div class="emoji">👹</div>
+    <h3>Jujutsu Kaisen</h3>
+    <p>El mundo de las maldiciones</p>
+    <a href="https://wa.me/573208693939?text=Hola%20Shinobis%20Bga%2C%20quiero%20consultar%20figuras%20de%20Jujutsu%20Kaisen.">Consultar figuras ↗</a>
+   </div>
+
+   <div class="category">
+    <div class="emoji">🪚</div>
+    <h3>Chainsaw Man</h3>
+    <p>El poder de los demonios</p>
+    <a href="https://wa.me/573208693939?text=Hola%20Shinobis%20Bga%2C%20quiero%20consultar%20figuras%20de%20Chainsaw%20Man.">Consultar figuras ↗</a>
+   </div>
 
   </div>
-</section>
+ </section>
 
-<section id="contacto" style="text-align:center">
-  <h2>¿Buscas una figura especial?</h2>
-  <p>¡Escríbenos y consulta nuestro catálogo!</p>
-  <a class="btn" href="https://wa.me/57TU_NUMERO">
+ <section>
+  <div class="feature">
+
+   <h2>¿Buscas una figura especial?</h2>
+
+   <p>
+    Cuéntanos qué personaje estás buscando.
+    En Shinobis Bga te ayudamos a encontrarlo.
+   </p>
+
+   <a class="btn" href="https://wa.me/573208693939?text=Hola%20Shinobis%20Bga%2C%20estoy%20buscando%20una%20figura%20especial.">
     CONSULTAR POR WHATSAPP
-  </a>
-</section>
+   </a>
+
+  </div>
+ </section>
+
+</main>
 
 <footer>
-  <p>SHINOBIS BGA 🇯🇵</p>
-  <p>El universo anime en un solo lugar.</p>
+ <strong>SHINOBIS BGA 🇯🇵</strong>
+ <p style="margin-top:10px">El universo anime en un solo lugar.</p>
+ <p style="margin-top:10px">Síguenos en Instagram</p>
 </footer>
 
 </body>
 </html>
+
